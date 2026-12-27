@@ -103,13 +103,13 @@ export default function Header() {
             className="group flex items-center gap-2 min-w-0"
             aria-label="Ir al inicio"
           >
-            <motion.div
+            <motion.img
               whileHover={{ rotate: 360 }}
               transition={{ duration: 0.6 }}
-              className="w-7 h-7 shrink-0 rounded-full bg-[#D89A52] flex items-center justify-center"
-            >
-              <span className="text-[#11100E] font-bold text-[10px]">A</span>
-            </motion.div>
+              src="/logo.png"
+              alt="Delicias De la Abuela"
+              className="w-8 h-8 shrink-0 rounded-full object-cover"
+            />
             <span className="hidden sm:inline font-display font-semibold text-[#F6F2EA] text-sm tracking-tight uppercase truncate">
               {business.name}
             </span>
